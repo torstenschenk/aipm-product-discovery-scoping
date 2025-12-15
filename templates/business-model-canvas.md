@@ -13,7 +13,6 @@
 **Why AI**: Processing text input and reasoning
 
 ## Revenue/Value Model
-**Internal Project**: Help them getting insight about their AI readiness and starting point.
 **External Product**: Subscription
 **Rough Value**: Implement AI and run change management in the right direction
 
