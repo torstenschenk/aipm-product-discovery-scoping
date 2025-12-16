@@ -13,7 +13,12 @@ For each suggestion, explain why it would work and what the main risks are.
 
 ## Prompt 2: Role Assignment
 ```
-Our team: [describe team members and skills]
+Our team: 
+Torsten: full stack software dev, business analysis, market research
+Sinan: full stack software dev, ai manager, use case requirements, process business analysis, defining usecases
+Hanza: frontend dev, little backend, product management, product owner
+Christian: market understanding, product management, user empathy
+
 Our project: [describe what you're building]
 Timeline: 3 weeks
 
